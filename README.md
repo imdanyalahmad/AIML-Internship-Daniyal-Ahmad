@@ -29,4 +29,11 @@ This repository contains my AI and Machine Learning practical labs and assignmen
 
 ## Purpose
 This repository documents my learning journey and practical experience in Artificial Intelligence and Machine Learning.
+Connect With Me
+
+I welcome opportunities to learn, collaborate, and contribute to data-driven projects.
+
+GitHub: [(https://github.com/imdanyalahmad)]
+
+LinkedIn: [(https://www.linkedin.com/in/daniyal-ahmad-397b33279/)]
 
