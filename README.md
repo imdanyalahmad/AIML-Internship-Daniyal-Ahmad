@@ -19,6 +19,7 @@ This repository contains my AI and Machine Learning practical labs and assignmen
 
 ## Tools & Technologies
 - Python
+- Jupyter_Notebooks
 - Google Colab
 - NumPy
 - Pandas
